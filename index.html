@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数据管理分析平台</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap');
+
+        body {
+            font-family: 'Noto Sans SC', sans-serif;
+            background-color: #e9ecef;
+            /* Changed */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            text-align: center;
+            background: white;
+            padding: 50px;
+            border-radius: 16px;
+            /* Changed */
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #1f2937;
+            font-weight: 700;
+            font-size: 28px;
+            margin-bottom: 40px;
+        }
+
+        .card-container {
+            display: flex;
+            gap: 25px;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: #f8f9fa;
+            /* Changed */
+            border: 1px solid #dee2e6;
+            /* Added */
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            cursor: pointer;
+            padding: 30px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+            width: 240px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+            border-color: #adb5bd;
+            /* Added hover effect for border */
+        }
+
+        .card .icon {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .card.shelf-efficiency .icon {
+            color: #2563eb;
+        }
+
+        .card.basket-analysis .icon {
+            color: #16a34a;
+        }
+
+        .card.auto-restock .icon {
+            color: #9333ea;
+        }
+
+        .card h2 {
+            font-size: 18px;
+            color: #374151;
+            margin: 0;
+            font-weight: 500;
+        }
+
+        .card p {
+            font-size: 14px;
+            color: #6b7280;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        @media (max-width: 900px) {
+            .card-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .container {
+                padding: 40px 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>数据管理分析平台</h1>
+        <div class="card-container">
+            <div class="card shelf-efficiency"
+                onclick="window.open('https://shelf-dashboard2-production.up.railway.app/')">
+                <div class="icon"><i class="fas fa-chart-pie"></i></div>
+                <h2>货架效率透析系统</h2>
+                <p>通过数据分析优化商品陈列，提升坪效和销售额。</p>
+            </div>
+            <div class="card basket-analysis"
+                onclick="window.open('https://gallant-warmth-production-ea0d.up.railway.app/login')">
+                <div class="icon"><i class="fas fa-shopping-basket"></i></div>
+                <h2>渗透率及购物篮分析</h2>
+                <p>深入了解顾客购买行为，发现商品间的关联，驱动精准营销。</p>
+            </div>
+            <div class="card auto-restock"
+                onclick="window.open('https://chain-store-manamge-production.up.railway.app/')">
+                <div class="icon"><i class="fas fa-truck-loading"></i></div>
+                <h2>自动补货系统</h2>
+                <p>智能化管理库存，自动触发补货，确保供应链流畅。</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
